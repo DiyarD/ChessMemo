@@ -76,6 +76,8 @@ src/
 - **Line** — Sequence of moves with metadata (title, start position, excluded moves)
 - **Card** — Individual cloze cards generated from lines
 
+Note: you can use my [repertoire generator script](https://github.com/DiyarD/Chess-Repertoire-Generator) to generate pgns that you can import to ChessMemo.
+
 ### Card Types
 
 1. **Move Cards** — The learner plays one move against a recorded sequence
